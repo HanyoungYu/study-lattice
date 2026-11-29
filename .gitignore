@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Obsidian
+.obsidian/
+
+# Incomplete notes
+00 Inbox/
+90 Templates/
