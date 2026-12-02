@@ -2,7 +2,6 @@
 title: Multi-Key Homomophic Encryption from TFHE
 date: 2026-11-10
 tags:
-  - "#HE"
   - "#MKHE"
   - TFHE
 status: reviewed
@@ -40,7 +39,7 @@ $\mathsf{RLWE.UniEnc}(\mu, z)$: For an input plaintext $\mu \in R$ and a secret 
 1. Sample $\mathbf d_1 \leftarrow U(T^d)$, $r \leftarrow \psi$, and $\mathbf e_1 \leftarrow D_\beta^d$. Set $\mathbf d_0 = -z \mathbf d_1 + r \mathbf g + \mathbf e_1 \in T^d$.
 2. Sample $\mathbf e_2 \leftarrow D_\beta^d$. Set $\mathbf d_2 = r \mathbf a + \mu \mathbf g + \mathbf e_2 \in T^d$ for the common reference string $\mathbf a$.
 
-The uni-encryption is easily rearranged in the standard form of [[Gentry-Sahai-Waters Encryption Scheme|RGSW ciphertexts]] as follows, which contains $4/3$ times more entries than uni-encryption. Given $d$ RLWE samples $[ \mathbf b | \mathbf a ] \in T^{d \times 2}$ for $\mathbf b = -z \mathbf a + \mathbf e$, we define a matrix $\mathbf M \in R^{2d \times d}$ as
+The uni-encryption is easily rearranged in the standard form of [[Fast Fully Homomorphic Encryption over the Torus#T(R)GSW and External/Internal Product|RGSW ciphertexts]] as follows, which contains $4/3$ times more entries than uni-encryption. Given $d$ RLWE samples $[ \mathbf b | \mathbf a ] \in T^{d \times 2}$ for $\mathbf b = -z \mathbf a + \mathbf e$, we define a matrix $\mathbf M \in R^{2d \times d}$ as
 $$
 \mathbf M = [~ \mathbf g^{-1}(-a_1) ~|~ \cdots ~|~ \mathbf g^{-1}(-a_d) ~|~ \mathbf g^{-1}(b_1) ~|~ \cdots ~|~ \mathbf g^{-1}(b_d) ~]^\top.
 $$

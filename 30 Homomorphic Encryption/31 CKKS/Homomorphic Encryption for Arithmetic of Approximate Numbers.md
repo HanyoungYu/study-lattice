@@ -2,7 +2,6 @@
 title: Homomorphic Encryption for Arithmetic of Approximate Numbers
 date: 2026-10-26
 tags:
-  - "#HE"
   - "#CKKS"
   - "#RLWE"
 status: reviewed

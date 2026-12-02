@@ -2,7 +2,6 @@
 title: Fast Fully Homomorphic Encryption over the Torus
 date: 2026-11-10
 tags:
-  - "#HE"
   - "#LWE"
   - "#RLWE"
   - "#GSW"
@@ -39,7 +38,7 @@ For any $\mathbf u \in \mathbb T^k$, its *gadget decomposition* is a vector $\ma
 
 In this section, only TGSW setting would be described. For TRGSW, it is enough to replace $\mathbb T$, $\mathbb Z$ with $T$, $R$ respectively and to set the LWE dimension as $n = 1$.
 
-**TGSW ciphertext.** TGSW is a torus variant of [[Gentry-Sahai-Waters Encryption Scheme|GSW encryption scheme]]. A TGSW ciphertext is defined as $\mathbf C = \mathbf Z + \mu \mathbf G_{n+1} \in \mathbb T^{d(n+1) \times (n+1)}$ with the matrix $\mathbf Z = [~ \mathbf b ~ | ~ \mathbf A ~]$ of $d(n+1)$ TLWE samples with a secret $\mathbf s \in \mathbb Z^n$ and the message $\mu \in \mathbb Z$. It has a defining property
+**TGSW ciphertext.** TGSW is a torus variant of [[High-Level Intuition for Gentry-Sahai-Waters Encryption Scheme|GSW encryption scheme]]. A TGSW ciphertext is defined as $\mathbf C = \mathbf Z + \mu \mathbf G_{n+1} \in \mathbb T^{d(n+1) \times (n+1)}$ with the matrix $\mathbf Z = [~ \mathbf b ~ | ~ \mathbf A ~]$ of $d(n+1)$ TLWE samples with a secret $\mathbf s \in \mathbb Z^n$ and the message $\mu \in \mathbb Z$. It has a defining property
 $$
 \mathbf C \begin{bmatrix} 1 \\ \mathbf s \end{bmatrix}
 = \begin{bmatrix} \mathbf b & \mathbf A\end{bmatrix} \begin{bmatrix} 1 \\ \mathbf s \end{bmatrix} + \mu (\mathbf I_k \otimes \mathbf g)\left( \begin{bmatrix} 1 \\ \mathbf s \end{bmatrix} \otimes 1 \right)

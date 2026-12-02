@@ -2,7 +2,6 @@
 title: A Full RNS Variant of Approximate Homomorphic Encryption
 date: 2026-11-07
 tags:
-  - HE
   - CKKS
   - RNS
 status: reviewed

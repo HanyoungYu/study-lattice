@@ -184,7 +184,7 @@ $$
 \implies
 s \geq \sqrt{\frac{\ln 2/\varepsilon}{\pi}} \cdot \frac{1}{\lambda_1(\Lambda^*)}.
 $$
-The second inequality is by the [[Banaszczyk's Transference Theorem|transference theorem]]. $\blacksquare$
+The second inequality is by the [[New Bounds in Some Transference Theorems in the Geometry of Numbers|transference theorem]]. $\blacksquare$
 
 > **Lemma 11.** (upper bound) For any $n$-dimensional full-rank lattice $\Lambda$ and any $\varepsilon > 0$,
 $$

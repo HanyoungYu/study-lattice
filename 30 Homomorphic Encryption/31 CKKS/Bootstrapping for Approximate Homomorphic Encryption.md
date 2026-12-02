@@ -2,7 +2,6 @@
 title: Bootstrapping for Approximate Homomorphic Encryption
 date: 2026-10-27
 tags:
-  - HE
   - CKKS
   - bootstrapping
 status: reviewed

@@ -1,5 +1,5 @@
 ---
-title: Banaszczyk's Transference Theorem
+title: New Bounds in Some Transference Theorems in the Geometry of Numbers
 date: 2026-11-27
 tags: []
 status: reviewed
